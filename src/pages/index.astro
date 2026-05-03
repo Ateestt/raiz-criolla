@@ -1,0 +1,862 @@
+---
+import BarNav from "../components/BarNav.astro";
+import Layout from "../layouts/Layout.astro";
+import "../styles/global.css";
+import ImgBanner from "../../src/assets/bannerprincipal.png";
+import ImgVision from "../../src/assets/bannerseccion.jpeg";
+
+import ImgProducto1 from "../../src/assets/material1.jpeg";
+import ImgProducto2 from "../../src/assets/material2.jpeg";
+import ImgProducto3 from "../../src/assets/material3.jpeg";
+
+import ImgInstruccion1 from "../../src/assets/instruccion1.jpeg";
+import ImgInstruccion2 from "../../src/assets/instruccion2.jpeg";
+import ImgInstruccion3 from "../../src/assets/instruccion3.jpeg";
+---
+
+<Layout>
+  <div class="bg-white">
+    <BarNav />
+
+    <div class="relative isolate px-6 pt-14 lg:px-8">
+      <div aria-hidden="true" class="absolute inset-0 -z-10 overflow-hidden">
+        <img
+          src={ImgBanner.src}
+          alt="Fondo Raíz Criolla"
+          class="size-full object-cover object-center brightness-100 grayscale-[10%]"
+        />
+        <div class="absolute inset-0 bg-black/50"></div>
+        <div class="absolute inset-0 backdrop-blur-[2px]"></div>
+      </div>
+
+      <div class="mx-auto max-w-2xl py-32 sm:py-48 lg:py-56">
+        <div class="text-center">
+          <div class="flex flex-col items-center justify-center bg-transparent px-2 py-8 sm:p-10">
+            <div class="flex items-center gap-2 sm:gap-8 justify-center w-full">
+              
+              <svg class="h-8 w-auto sm:h-16 md:h-24 text-white shrink-0" viewBox="0 0 300 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path 
+                  d="M10 110 L80 60 L120 20 L150 55 L180 45 L220 80 L290 110" 
+                  stroke="currentColor" 
+                  stroke-width="6" 
+                  stroke-linecap="round" 
+                  stroke-linejoin="round"
+                />
+              </svg>
+
+              <h1 class="text-4xl sm:text-5xl md:text-7xl font-bold tracking-tight text-balance text-white shrink">
+                Raíz Criolla
+              </h1>
+
+              <svg class="h-8 w-auto sm:h-16 md:h-24 text-white shrink-0" viewBox="0 0 300 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path 
+                  d="M10 110 L50 90 L90 30 L130 60 L160 15 L210 50 L250 85 L290 110" 
+                  stroke="currentColor" 
+                  stroke-width="6" 
+                  stroke-linecap="round" 
+                  stroke-linejoin="round"
+                />
+              </svg>
+
+            </div>
+          </div>
+          <p
+            class="mt-8 text-lg font-medium text-pretty text-gray-200 sm:text-xl/8"
+          >
+            Auténtica tradición colombiana con calidad estandarizada. La arepa
+            perfecta, siempre.
+          </p>
+          <div class="mt-10 flex items-center justify-center gap-x-6">
+            <a
+              href="#redessociales"
+              class="rounded-xl bg-green-600 px-6 py-3 text-sm font-bold text-white shadow-lg hover:bg-green-500 hover:scale-105 transition-all focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-green-600"
+            >
+              Nuestras redes sociales
+            </a>
+            <a
+              href="#esencia"
+              class="text-sm/6 font-semibold text-gray-200 hover:text-white transition"
+            >
+              Conócenos <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div
+    id="esencia"
+    class="relative isolate overflow-hidden bg-white px-6 py-24 sm:py-32 lg:overflow-visible lg:px-0"
+  >
+    <div class="absolute inset-0 -z-10 overflow-hidden">
+      <svg
+        aria-hidden="true"
+        class="absolute top-0 left-[max(50%,25rem)] h-[64rem] w-[128rem] -translate-x-1/2 mask-[radial-gradient(64rem_64rem_at_top,white,transparent)] text-gray-200 dark:opacity-5 transition-colors duration-300"
+        >
+        <defs>
+          <g
+            id="arepa-icon"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M12 2c5.5 0 10 4 10 10s-4.5 10-10 10S2 17.5 2 12 6.5 2 12 2z"></path>
+            <path d="M7 8c1.5-1 3-1 4.5 0"></path>
+            <path d="M14 16c1.5.5 3 0 4-1"></path>
+            <path d="M6 15c1 1 2.5 1.5 4 1"></path>
+            <path d="M15 7c1 0 2 .5 2.5 1.5"></path>
+            <path d="M9.5 12c1.5-1.5 3.5-1 4.5.5"></path>
+          </g>
+
+          <pattern
+            id="arepa-pattern"
+            width="400"
+            height="400"
+            x="50%"
+            y="-1"
+            patternUnits="userSpaceOnUse"
+          >
+            <g transform="translate(40, 40)"><use href="#arepa-icon" transform="scale(2.2) rotate(15 12 12)"></use></g>
+            <g transform="translate(240, 80)"><use href="#arepa-icon" transform="scale(1.8) rotate(-45 12 12)"></use></g>
+            <g transform="translate(120, 200)"><use href="#arepa-icon" transform="scale(2.5) rotate(70 12 12)"></use></g>
+            <g transform="translate(320, 260)"><use href="#arepa-icon" transform="scale(1.9) rotate(-15 12 12)"></use></g>
+            <g transform="translate(50, 320)"><use href="#arepa-icon" transform="scale(1.6) rotate(-80 12 12)"></use></g>
+            <g transform="translate(200, 350)"><use href="#arepa-icon" transform="scale(2.4) rotate(30 12 12)"></use></g>
+            <g transform="translate(350, 140)"><use href="#arepa-icon" transform="scale(2.1) rotate(120 12 12)"></use></g>
+            <g transform="translate(180, 20)"><use href="#arepa-icon" transform="scale(1.7) rotate(-110 12 12)"></use></g>
+          </pattern>
+        </defs>
+
+        <rect
+          width="100%"
+          height="100%"
+          fill="url(#arepa-pattern)"
+          stroke-width="0"
+        ></rect>
+      </svg>
+    </div>
+
+    <div
+      class="mx-auto grid max-w-2xl grid-cols-1 gap-x-8 gap-y-16 lg:mx-0 lg:max-w-none lg:grid-cols-2 lg:items-start lg:gap-y-10"
+    >
+      <div
+        class="lg:col-span-2 lg:col-start-1 lg:row-start-1 lg:mx-auto lg:grid lg:w-full lg:max-w-7xl lg:grid-cols-2 lg:gap-x-8 lg:px-8"
+      >
+        <div class="lg:pr-4">
+          <div class="lg:max-w-lg">
+            <p
+              class="text-base/7 font-bold text-green-600 uppercase tracking-wide"
+            >
+              Nuestra Esencia
+            </p>
+            <h1
+              class="mt-2 text-4xl font-bold tracking-tight text-gray-900 sm:text-5xl"
+            >
+              ¿Qué es Raíz Criolla?
+            </h1>
+            <p class="mt-6 text-xl/8 text-gray-700">
+              Somos el puente entre la calidez de la cocina tradicional
+              colombiana y la excelencia operativa de la gastronomía moderna. En
+              Raíz Criolla nos dedicamos a elaborar arepas de clase mundial para
+              el paladar regiomontano.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="lg:sticky lg:top-10 lg:col-start-2 lg:row-span-2 lg:row-start-1"
+      >
+        <div class="relative mt-8 lg:mt-0">
+          <div
+            class="overflow-hidden rounded-2xl bg-gray-900 shadow-xl border border-gray-100"
+          >
+            <img
+              src={ImgVision.src}
+              alt="Auténticas Arepas Colombianas"
+              class="w-full object-cover lg:aspect-[4/5] xl:aspect-[1/1] h-auto max-h-[300px] lg:max-h-none transition-transform duration-500 hover:scale-105"
+            />
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="lg:col-span-2 lg:col-start-1 lg:row-start-2 lg:mx-auto lg:grid lg:w-full lg:max-w-7xl lg:grid-cols-2 lg:gap-x-8 lg:px-8"
+      >
+        <div class="lg:pr-4">
+          <div class="max-w-xl text-base/7 text-gray-600 lg:max-w-lg">
+            <p>
+              Creemos firmemente que la comida rápida no tiene por qué estar
+              reñida con la calidad artesanal. Por eso, hemos estructurado
+              nuestro negocio en torno a tres pilares fundamentales que
+              garantizan tu satisfacción total.
+            </p>
+
+            <ul role="list" class="mt-8 space-y-8 text-gray-600">
+              <li class="flex gap-x-3">
+                <svg
+                  viewBox="0 0 20 20"
+                  fill="currentColor"
+                  class="mt-1 size-6 flex-none text-green-600"
+                  aria-hidden="true"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    d="M10 18a8 8 0 1 0 0-16 8 8 0 0 0 0 16Zm3.857-9.809a.75.75 0 0 0-1.214-.882l-3.483 4.79-1.88-1.88a.75.75 0 1 0-1.06 1.061l2.5 2.5a.75.75 0 0 0 1.137-.089l4-5.5Z"
+                    clip-rule="evenodd"></path>
+                </svg>
+                <span
+                  ><strong class="font-bold text-gray-900"
+                    >Nuestros Productos.</strong
+                  > Ofrecemos un menú enfocado y especializado. Desde la clásica arepa
+                  de queso hasta rellenos premium, todas elaboradas al momento de
+                  tu pedido.</span
+                >
+              </li>
+              <li class="flex gap-x-3">
+                <svg
+                  viewBox="0 0 20 20"
+                  fill="currentColor"
+                  class="mt-1 size-6 flex-none text-green-600"
+                  aria-hidden="true"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    d="M10 18a8 8 0 1 0 0-16 8 8 0 0 0 0 16Zm3.857-9.809a.75.75 0 0 0-1.214-.882l-3.483 4.79-1.88-1.88a.75.75 0 1 0-1.06 1.061l2.5 2.5a.75.75 0 0 0 1.137-.089l4-5.5Z"
+                    clip-rule="evenodd"></path>
+                </svg>
+                <span
+                  ><strong class="font-bold text-gray-900"
+                    >Nuestra Visión.</strong
+                  > Convertirnos en el máximo referente de comida latina estandarizada
+                  en Monterrey y Apodaca, elevando el estándar del servicio a domicilio
+                  y *take-out*.</span
+                >
+              </li>
+              <li class="flex gap-x-3">
+                <svg
+                  viewBox="0 0 20 20"
+                  fill="currentColor"
+                  class="mt-1 size-6 flex-none text-green-600"
+                  aria-hidden="true"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    d="M10 18a8 8 0 1 0 0-16 8 8 0 0 0 0 16Zm3.857-9.809a.75.75 0 0 0-1.214-.882l-3.483 4.79-1.88-1.88a.75.75 0 1 0-1.06 1.061l2.5 2.5a.75.75 0 0 0 1.137-.089l4-5.5Z"
+                    clip-rule="evenodd"></path>
+                </svg>
+                <span
+                  ><strong class="font-bold text-gray-900"
+                    >El Compromiso.</strong
+                  > Si pruebas una arepa hoy y regresas en un mes, te garantizamos
+                  que el sabor, tamaño y textura serán exactamente iguales. Sin sorpresas,
+                  solo perfección.</span
+                >
+              </li>
+            </ul>
+
+            <h2 class="mt-16 text-2xl font-bold tracking-tight text-gray-900">
+              Cultura, sabor y modernidad
+            </h2>
+            <p class="mt-6">
+              Más que simplemente vender comida, compartimos un pedazo de
+              nuestra tierra en cada entrega, respetando la receta original pero
+              operando bajo estándares de higiene y calidad propios de una
+              franquicia moderna.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section class="bg-gray-50 py-24 sm:py-32 border-y border-gray-200">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl mb-16">
+        <p class="text-base/7 font-bold text-green-600 uppercase tracking-wide">
+          Materia Prima
+        </p>
+        <h2
+          class="mt-2 text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl"
+        >
+          La base de nuestra calidad
+        </h2>
+        <p class="mt-4 text-lg text-gray-600">
+          Una gran arepa comienza mucho antes de llegar a la plancha.
+          Seleccionamos rigurosamente a nuestros proveedores para asegurar que
+          cada elemento cumpla con nuestros estándares.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 gap-8 md:grid-cols-3">
+        <div
+          class="bg-white rounded-2xl p-4 shadow-md border border-gray-100 hover:shadow-xl transition-shadow duration-300"
+        >
+          <div class="overflow-hidden rounded-xl">
+            <img
+              src={ImgProducto1.src}
+              alt="Queso Fresco y Oaxaca"
+              class="aspect-video w-full object-cover hover:scale-105 transition-transform duration-500"
+            />
+          </div>
+          <div class="mt-6 px-2">
+            <h3 class="text-xl font-bold text-gray-900">
+              Mezcla de Quesos Premium
+            </h3>
+            <p class="mt-2 text-sm text-gray-600 leading-relaxed">
+              El balance ideal: el hilado perfecto del queso tipo Oaxaca que se
+              funde en cada bocado, combinado con la textura tradicional del
+              queso fresco.
+            </p>
+          </div>
+        </div>
+
+        <div
+          class="bg-white rounded-2xl p-4 shadow-md border border-gray-100 hover:shadow-xl transition-shadow duration-300"
+        >
+          <div class="overflow-hidden rounded-xl">
+            <img
+              src={ImgProducto3.src}
+              alt="Mantequilla pura"
+              class="aspect-video w-full object-cover hover:scale-105 transition-transform duration-500"
+            />
+          </div>
+          <div class="mt-6 px-2">
+            <h3 class="text-xl font-bold text-gray-900">
+              Mantequilla Pura Sin Sal
+            </h3>
+            <p class="mt-2 text-sm text-gray-600 leading-relaxed">
+              Elaborada 100% con crema de vaca. Aporta el dorado crujiente por
+              fuera y la máxima suavidad por dentro, potenciando el sabor de la
+              masa.
+            </p>
+          </div>
+        </div>
+
+        <div
+          class="bg-white rounded-2xl p-4 shadow-md border border-gray-100 hover:shadow-xl transition-shadow duration-300"
+        >
+          <div class="overflow-hidden rounded-xl">
+            <img
+              src={ImgProducto2.src}
+              alt="Harina de maíz"
+              class="aspect-video w-full object-cover hover:scale-105 transition-transform duration-500"
+            />
+          </div>
+          <div class="mt-6 px-2">
+            <h3 class="text-xl font-bold text-gray-900">
+              Harina de Maíz Seleccionada
+            </h3>
+            <p class="mt-2 text-sm text-gray-600 leading-relaxed">
+              Molienda extrafina de la más alta calidad. La base estructural que
+              nos permite garantizar una textura impecable y estandarizada todos
+              los días.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="relative isolate overflow-hidden py-24 sm:py-32 border-y border-gray-100 bg-white">
+    
+    <div class="absolute inset-0 -z-10 overflow-hidden">
+      <svg
+        aria-hidden="true"
+        class="absolute inset-0 h-full w-full text-gray-100 dark:opacity-5 transition-colors duration-300"
+      >
+        <defs>
+          <pattern
+            id="arepa-pattern-dense"
+            width="250"
+            height="250"
+            x="50%"
+            y="-1"
+            patternUnits="userSpaceOnUse"
+          >
+            <g transform="translate(30, 30)"><use href="#arepa-icon" transform="scale(1.8) rotate(15 12 12)"></use></g>
+            <g transform="translate(150, 40)"><use href="#arepa-icon" transform="scale(1.3) rotate(-45 12 12)"></use></g>
+            <g transform="translate(80, 120)"><use href="#arepa-icon" transform="scale(2.1) rotate(70 12 12)"></use></g>
+            <g transform="translate(200, 140)"><use href="#arepa-icon" transform="scale(1.6) rotate(-15 12 12)"></use></g>
+            <g transform="translate(40, 200)"><use href="#arepa-icon" transform="scale(1.4) rotate(-80 12 12)"></use></g>
+            <g transform="translate(160, 220)"><use href="#arepa-icon" transform="scale(2) rotate(30 12 12)"></use></g>
+            <g transform="translate(100, 50)"><use href="#arepa-icon" transform="scale(1.5) rotate(120 12 12)"></use></g>
+            <g transform="translate(220, 80)"><use href="#arepa-icon" transform="scale(1.7) rotate(-110 12 12)"></use></g>
+            <g transform="translate(120, 180)"><use href="#arepa-icon" transform="scale(1.2) rotate(45 12 12)"></use></g>
+          </pattern>
+        </defs>
+
+        <rect
+          width="100%"
+          height="100%"
+          fill="url(#arepa-pattern-dense)"
+          stroke-width="0"
+        ></rect>
+      </svg>
+    </div>
+
+    <div class="mx-auto max-w-7xl px-6 lg:px-8">
+      <div class="mx-auto max-w-2xl lg:text-center mb-16 lg:mb-24">
+        <p
+          class="text-base/7 font-bold text-green-600 uppercase tracking-widest"
+        >
+          El toque final
+        </p>
+        <h2
+          class="mt-2 text-4xl font-bold tracking-tight text-gray-900 sm:text-5xl text-balance leading-tight"
+        >
+          Tu arepa perfecta en 10 minutos
+        </h2>
+        <p class="mt-6 text-lg text-gray-600 leading-relaxed">
+          Nosotros hacemos el trabajo pesado: amasamos, estandarizamos a 170g y
+          precocemos. Sigue este flujo optimizado y despierta la magia del fogón
+          colombiano en tu propia sartén.
+        </p>
+      </div>
+
+      <div class="space-y-16 lg:space-y-24 relative overflow-hidden">
+        <div class="lg:flex lg:items-center lg:gap-12 relative group">
+          <div
+            class="lg:w-1/2 flex justify-center mb-8 lg:mb-0 relative overflow-hidden rounded-2xl border border-gray-200 shadow-lg bg-white"
+          >
+            <img
+              src={ImgInstruccion1.src}
+              alt="Calentando sartén y mantequilla Raíz Criolla"
+              class="w-full h-full aspect-square lg:aspect-video object-cover rounded-2xl"
+            />
+          </div>
+          <div class="lg:w-1/2 lg:pl-10 relative z-10 bg-white/60 backdrop-blur-xs rounded-xl p-4 lg:bg-transparent lg:backdrop-blur-none lg:p-0">
+            <div class="flex items-center gap-5 mb-6">
+              <div
+                class="flex size-16 flex-none items-center justify-center rounded-2xl bg-green-50 text-green-600 shadow-inner group-hover:bg-green-600 group-hover:text-white transition-colors duration-300"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  class="size-8"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M15.362 5.214A8.252 8.252 0 0 1 12 21 8.25 8.25 0 0 1 6.038 7.047 8.287 8.287 0 0 0 9 9.601a8.983 8.983 0 0 1 3.361-6.867 8.21 8.21 0 0 0 3 2.48Z"
+                  ></path>
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M12 18a3.75 3.75 0 0 0 .495-7.468 5.99 5.99 0 0 0-1.925 3.547 5.975 5.975 0 0 1-2.133-1.001A3.75 3.75 0 0 0 12 18Z"
+                  ></path>
+                </svg>
+              </div>
+              <div>
+                <span
+                  class="text-sm font-bold text-green-600 tracking-wider uppercase"
+                  >Paso 1</span
+                >
+                <h3 class="text-3xl font-bold text-gray-900 leading-tight">
+                  Calor y Mantequilla
+                </h3>
+              </div>
+            </div>
+            <p class="text-base/7 text-gray-600 leading-relaxed">
+              Calienta tu comal, plancha o sartén a <strong
+                class="font-semibold text-gray-900">fuego medio-alto</strong
+              >. Agrega un toque de nuestra mantequilla pura sin sal (o un poco
+              de aceite). Este es el "algoritmo del dorado": el secreto para
+              lograr una costra inigualable y un dorado uniforme.
+            </p>
+          </div>
+        </div>
+
+        <div
+          class="lg:flex lg:items-center lg:gap-12 lg:flex-row-reverse relative group"
+        >
+          <div
+            class="lg:w-1/2 flex justify-center mb-8 lg:mb-0 relative overflow-hidden rounded-2xl border border-gray-100 shadow-lg bg-white"
+          >
+            <img
+              src={ImgInstruccion2.src}
+              alt="Dorado perfecto de arepa Raíz Criolla"
+              class="w-full h-full aspect-square lg:aspect-video object-cover rounded-2xl"
+            />
+          </div>
+          <div class="lg:w-1/2 lg:pr-10 relative z-10 bg-white/60 backdrop-blur-xs rounded-xl p-4 lg:bg-transparent lg:backdrop-blur-none lg:p-0">
+            <div class="flex items-center gap-5 mb-6">
+              <div
+                class="flex size-16 flex-none items-center justify-center rounded-2xl bg-green-50 text-green-600 shadow-inner group-hover:bg-green-600 group-hover:text-white transition-colors duration-300"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  class="size-8"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M12 6v6h4.5m4.5 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"></path>
+                </svg>
+              </div>
+              <div>
+                <span
+                  class="text-sm font-bold text-green-600 tracking-wider uppercase"
+                  >Paso 2</span
+                >
+                <h3 class="text-3xl font-bold text-gray-900 leading-tight">
+                  El Dorado Perfecto
+                </h3>
+              </div>
+            </div>
+            <p class="text-base/7 text-gray-600 leading-relaxed">
+              Coloca tu arepa precocida Raíz Criolla. Déjala asar de <strong
+                class="font-semibold text-gray-900"
+                >4 a 5 minutos por cada lado</strong
+              >. Sabrás que está lista cuando veas ese tono ámbar dorado
+              irresistible y, al darle unos golpecitos con el dedo, suene
+              ligeramente hueca y crujiente al tacto.
+            </p>
+          </div>
+        </div>
+
+        <div class="lg:flex lg:items-center lg:gap-12 relative group">
+          <div
+            class="lg:w-1/2 flex justify-center mb-8 lg:mb-0 relative overflow-hidden rounded-2xl border border-green-100 shadow-lg bg-white"
+          >
+            <img
+              src={ImgInstruccion3.src}
+              alt="Rellenando arepa Raíz Criolla con queso"
+              class="w-full h-full aspect-square lg:aspect-video object-cover rounded-2xl"
+            />
+          </div>
+          <div class="lg:w-1/2 lg:pl-10 relative z-10 bg-white/60 backdrop-blur-xs rounded-xl p-4 lg:bg-transparent lg:backdrop-blur-none lg:p-0">
+            <div class="flex items-center gap-5 mb-6">
+              <div
+                class="flex size-16 flex-none items-center justify-center rounded-2xl bg-green-600 text-white shadow-md group-hover:bg-green-700 transition-colors duration-300"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  class="size-8"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M13.5 16.875h3.375m-9.75 0h3.375m1.875 0v3.375C12 21.188 11.188 22 10.125 22H6.375A2.625 2.625 0 0 1 3.75 19.375v-13.5A2.625 2.625 0 0 1 6.375 3.25H10.125a2.625 2.625 0 0 1 2.625 2.625v13.5ZM17.625 4.875H20.25a2.625 2.625 0 0 1 2.625 2.625v11.25c0 1.45-1.175 2.625-2.625 2.625h-2.625a2.625 2.625 0 0 1-2.625-2.625V7.5a2.625 2.625 0 0 1 2.625-2.625Z"
+                  ></path>
+                </svg>
+              </div>
+              <div>
+                <span
+                  class="text-sm font-bold text-green-600 tracking-wider uppercase"
+                  >Paso 3</span
+                >
+                <h3 class="text-3xl font-bold text-gray-900 leading-tight">
+                  Abre, Rellena y Disfruta
+                </h3>
+              </div>
+            </div>
+            <p class="text-base/7 text-gray-600 leading-relaxed">
+              Retírala del fuego. Con un cuchillo de sierra, haz un corte
+              lateral formando un bolsillo (¡sin separarla por completo!).
+              Introduce nuestra mezcla de quesos o tu guiso favorito. Gracias a
+              su <strong class="font-semibold text-gray-900"
+                >peso estandarizado de 170g</strong
+              >, resistirá cualquier relleno. ¡A disfrutar!
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div id="contacto" class="bg-gray-50 border-t border-gray-200">
+    <div class="mx-auto max-w-7xl px-4 py-24 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 gap-12 md:grid-cols-2 lg:gap-16">
+        <div class="flex flex-col justify-center">
+          <p
+            class="text-base/7 font-bold text-green-600 uppercase tracking-wide"
+          >
+            Haz tu pedido
+          </p>
+          <h2 class="mt-2 text-3xl font-bold text-gray-900 sm:text-4xl">
+            Hablemos de Arepas
+          </h2>
+          <p class="mt-6 text-lg text-gray-600">
+            ¿Listo para probar nuestro menú o necesitas cotizar un evento de
+            catering en la zona metropolitana? Llena el formulario o escríbenos
+            directamente.
+          </p>
+
+          <dl class="mt-10 space-y-6">
+            <div class="flex gap-x-4">
+              <dt class="flex-none">
+                <span class="sr-only">WhatsApp</span>
+                <div
+                  class="flex size-10 items-center justify-center rounded-lg bg-green-100"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke-width="1.5"
+                    stroke="currentColor"
+                    class="size-5 text-green-600"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="M10.5 1.5H8.25A2.25 2.25 0 0 0 6 3.75v16.5a2.25 2.25 0 0 0 2.25 2.25h7.5A2.25 2.25 0 0 0 18 20.25V3.75a2.25 2.25 0 0 0-2.25-2.25H13.5m-3 0V3h3V1.5m-3 0h3m-3 18.75h3"
+                    ></path>
+                  </svg>
+                </div>
+              </dt>
+              <dd
+                class="flex items-center text-base font-semibold text-gray-900"
+              >
+                +52 81 0000 0000
+              </dd>
+            </div>
+
+            <div class="flex gap-x-4">
+              <dt class="flex-none">
+                <span class="sr-only">Email</span>
+                <div
+                  class="flex size-10 items-center justify-center rounded-lg bg-green-100"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke-width="1.5"
+                    stroke="currentColor"
+                    class="size-5 text-green-600"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75"
+                    ></path>
+                  </svg>
+                </div>
+              </dt>
+              <dd
+                class="flex items-center text-base font-semibold text-gray-900"
+              >
+                pedidos@raizcriolla.com
+              </dd>
+            </div>
+
+            <div class="flex gap-x-4">
+              <dt class="flex-none">
+                <span class="sr-only">Location</span>
+                <div
+                  class="flex size-10 items-center justify-center rounded-lg bg-green-100"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke-width="1.5"
+                    stroke="currentColor"
+                    class="size-5 text-green-600"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="m2.25 12 8.954-8.955c.44-.439 1.152-.439 1.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75M8.25 21h8.25"
+                    ></path>
+                  </svg>
+                </div>
+              </dt>
+              <dd
+                class="flex items-center text-base font-semibold text-gray-900"
+              >
+                Apodaca y Monterrey, N.L.
+              </dd>
+            </div>
+          </dl>
+        </div>
+
+        <form
+          action="#"
+          class="space-y-6 rounded-2xl border border-gray-100 bg-white p-8 shadow-xl"
+        >
+          <div>
+            <label class="block text-sm font-semibold text-gray-900" for="name"
+              >Nombre Completo</label
+            >
+            <input
+              class="mt-2 w-full rounded-xl border-gray-300 py-3 px-4 text-gray-900 shadow-sm focus:border-green-600 focus:ring-green-600"
+              id="name"
+              type="text"
+              placeholder="Ej. Juan Pérez"
+              required
+            />
+          </div>
+
+          <div>
+            <label class="block text-sm font-semibold text-gray-900" for="phone"
+              >Teléfono / WhatsApp</label
+            >
+            <input
+              class="mt-2 w-full rounded-xl border-gray-300 py-3 px-4 text-gray-900 shadow-sm focus:border-green-600 focus:ring-green-600"
+              id="phone"
+              type="tel"
+              placeholder="Ej. 81 1234 5678"
+              required
+            />
+          </div>
+
+          <div>
+            <label
+              class="block text-sm font-semibold text-gray-900"
+              for="message">Mensaje o Pedido</label
+            >
+            <textarea
+              class="mt-2 w-full resize-none rounded-xl border-gray-300 py-3 px-4 text-gray-900 shadow-sm focus:border-green-600 focus:ring-green-600"
+              id="message"
+              rows="4"
+              placeholder="¿Cuántas arepas preparamos para ti?"
+              required></textarea>
+          </div>
+
+          <button
+            class="block w-full rounded-xl bg-green-600 px-8 py-4 text-center text-sm font-bold text-white shadow-md transition-colors hover:bg-green-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-green-600"
+            type="submit"
+          >
+            Enviar Mensaje
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <div
+    id="redessociales"
+    class="bg-white py-16 sm:py-24 border-t border-gray-100"
+  >
+    <div class="mx-auto max-w-7xl px-6 lg:px-8">
+      <div class="max-w-2xl">
+        <p
+          class="text-base/7 font-bold text-green-600 uppercase tracking-widest"
+        >
+          Únete a la comunidad
+        </p>
+        <h2
+          class="mt-2 text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl"
+        >
+          Conecta con Raíz Criolla
+        </h2>
+        <p class="mt-4 text-lg text-gray-600">
+          Descubre nuevas recetas, promociones exclusivas y el detrás de escena
+          de nuestra producción estandarizada. Síguenos y comparte cómo
+          disfrutas tus arepas.
+        </p>
+      </div>
+
+      <div class="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <a
+          href="https://instagram.com/raizcriollaoficial"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="flex flex-col items-center justify-center bg-gray-50 p-8 grayscale transition-all duration-300 hover:grayscale-0 hover:bg-white hover:shadow-lg hover:-translate-y-1 rounded-2xl border border-gray-100 group"
+        >
+          <svg
+            fill="#E4405F"
+            viewBox="0 0 24 24"
+            class="size-12 mb-4 transition-transform group-hover:scale-110"
+          >
+            <path
+              d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"
+            ></path>
+          </svg>
+          <h3 class="text-lg font-bold text-gray-900">Instagram</h3>
+          <p
+            class="text-sm font-medium text-gray-500 mt-1 group-hover:text-[#E4405F] transition-colors"
+          >
+            @raizcriollaoficial
+          </p>
+        </a>
+
+        <a
+          href="https://facebook.com/raizcriollaoficial"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="flex flex-col items-center justify-center bg-gray-50 p-8 grayscale transition-all duration-300 hover:grayscale-0 hover:bg-white hover:shadow-lg hover:-translate-y-1 rounded-2xl border border-gray-100 group"
+        >
+          <svg
+            fill="#1877F2"
+            viewBox="0 0 24 24"
+            class="size-12 mb-4 transition-transform group-hover:scale-110"
+          >
+            <path
+              d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.469h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.469h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"
+            ></path>
+          </svg>
+          <h3 class="text-lg font-bold text-gray-900">Facebook</h3>
+          <p
+            class="text-sm font-medium text-gray-500 mt-1 group-hover:text-[#1877F2] transition-colors"
+          >
+            @raizcriollaoficial
+          </p>
+        </a>
+
+        <a
+          href="https://tiktok.com/@raizcriollaoficial"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="flex flex-col items-center justify-center bg-gray-50 p-8 grayscale transition-all duration-300 hover:grayscale-0 hover:bg-white hover:shadow-lg hover:-translate-y-1 rounded-2xl border border-gray-100 group"
+        >
+          <svg
+            fill="#000000"
+            viewBox="0 0 24 24"
+            class="size-12 mb-4 transition-transform group-hover:scale-110"
+          >
+            <path
+              d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93v7.2c0 1.61-.41 3.22-1.22 4.58-1.29 2.17-3.66 3.58-6.19 3.86-2.13.23-4.36-.2-6.07-1.5-1.92-1.46-3.04-3.83-2.95-6.24.09-2.45 1.34-4.73 3.39-6.04 1.83-1.17 4.19-1.45 6.31-1.02v4.06c-1.3-.34-2.73-.24-3.9.43-1.07.62-1.8 1.83-1.88 3.1-.08 1.3.43 2.6 1.34 3.49 1.12 1.1 2.76 1.48 4.23 1.09 1.36-.36 2.45-1.48 2.79-2.86.15-.62.18-1.27.18-1.91V0h3.89z"
+            ></path>
+          </svg>
+          <h3 class="text-lg font-bold text-gray-900">TikTok</h3>
+          <p
+            class="text-sm font-medium text-gray-500 mt-1 group-hover:text-black transition-colors"
+          >
+            @raizcriollaoficial
+          </p>
+        </a>
+
+        <a
+          href="https://youtube.com/@raizcriollaoficial"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="flex flex-col items-center justify-center bg-gray-50 p-8 grayscale transition-all duration-300 hover:grayscale-0 hover:bg-white hover:shadow-lg hover:-translate-y-1 rounded-2xl border border-gray-100 group"
+        >
+          <svg
+            fill="#FF0000"
+            viewBox="0 0 24 24"
+            class="size-12 mb-4 transition-transform group-hover:scale-110"
+          >
+            <path
+              d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"
+            ></path>
+          </svg>
+          <h3 class="text-lg font-bold text-gray-900">YouTube</h3>
+          <p
+            class="text-sm font-medium text-gray-500 mt-1 group-hover:text-[#FF0000] transition-colors"
+          >
+            @raizcriollaoficial
+          </p>
+        </a>
+      </div>
+    </div>
+  </div>
+</Layout>
